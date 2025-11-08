@@ -1,0 +1,581 @@
+body{
+    background-color: rgb(214, 232, 238);
+}
+.pic{
+    width: 100px;
+    height:100px ;
+    position: relative;
+    margin-top: 5px;
+    border-radius: 15px;
+    margin-left: 9px;
+}
+.fleur{
+    width: 50px;
+    height:50px ;
+    position: relative;
+    margin-top: -40px;
+    border-radius: 15px;
+    margin-left:-3px;
+}
+.fleur2{
+    width: 50px;
+    height:50px ;
+    position: absolute;
+    margin-top: -36px;
+    border-radius: 15px;
+    margin-left: 955px;
+}
+.fleur3{
+    width: 50px;
+    height:50px ;
+    position: relative;
+    margin-top: 1px;
+    border-radius: 15px;
+    margin-left:-3px;
+}
+.fleur4{
+    width: 50px;
+    height:50px ;
+    position: absolute;
+    margin-top: 1px;
+    border-radius: 15px;
+    margin-left: 955px;
+}
+.fleur5{
+    width: 50px;
+    height:50px ;
+    position: relative;
+    margin-top: 1px;
+    border-radius: 15px;
+    margin-left:-3px;
+}
+.fleur6{
+    width: 50px;
+    height:50px ;
+    position: absolute;
+    margin-top: 1px;
+    border-radius: 15px;
+    margin-left: 955px;
+}
+.fleur7{
+    width: 50px;
+    height:50px ;
+    position: relative;
+    margin-top: 1px;
+    border-radius: 15px;
+    margin-left:-3px;
+}
+.fleur8{
+    width: 50px;
+    height:50px ;
+    position: absolute;
+    margin-top: 1px;
+    border-radius: 15px;
+    margin-left: 955px;
+}
+.fleur9{
+    width: 50px;
+    height:50px ;
+    position: relative;
+    margin-top: 1px;
+    border-radius: 15px;
+    margin-left:-3px;
+}
+.fleur10{
+    width: 50px;
+    height:50px ;
+    position: absolute;
+    margin-top: 1px;
+    border-radius: 15px;
+    margin-left: 955px;
+}
+.pan{
+    width:900px ;
+    height:32px ;
+    background-color: rgb(214, 232, 238);
+    margin-top: -70px;
+    margin-left: 275px ;
+    border-radius:10px ;
+    position:relative;
+}
+.acceuil{
+color:#394C52;
+margin-top: -30px;
+font-weight: bold;
+margin-left: 350px ;
+position:relative;
+font-size: medium;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+transform: scale(1 1);
+cursor: pointer;
+}
+.acceuil:hover{
+transition: ease-in;
+color: #394C52;
+}
+.acceuil a{
+    text-decoration: none;
+    color: #394C52;
+}
+.acceuil a:hover{
+    text-decoration: none;
+    color: #845946;
+}
+.dieu{
+    color:#845946;
+    margin-top: -20px;
+    font-weight: bold;
+    margin-left: 460px ;
+    position:relative;
+    font-size: medium;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    transform: scale(1 1);
+    cursor: pointer;
+    text-decoration: none;
+    }
+    .dieu:hover{
+    transition: ease-in;
+     color:#845946;
+    
+    text-decoration: none;
+    }
+    .dieu a{
+        text-decoration: none;
+        color: #394C52;
+    }
+    
+.his{
+        color:#394C52;
+        margin-top: -19px;
+        font-weight: bold;
+        margin-left: 616px ;
+        position:relative;
+        font-size: medium;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        transform: scale(1 1);
+        cursor: pointer;
+        text-decoration: none;
+        }
+    .his:hover{
+        transition: ease-in;
+         color:#394C52;
+        
+        text-decoration: none;
+        }
+    .his a{
+            text-decoration: none;
+            color: #394C52;
+        }
+        .his a:hover{
+            text-decoration: none;
+            color: #845946;
+        }
+.about{
+          color:#394C52;
+            margin-top: -19px;
+            font-weight: bold;
+            margin-left: 752px ;
+            position:relative;
+            font-size: medium;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            transform: scale(1 1);
+            cursor: pointer;
+            text-decoration: none;
+            }
+    .about:hover{
+            transition: ease-in;
+             color:#394C52;
+            
+            text-decoration: none;
+            }
+    .about a
+    {
+        text-decoration: none;
+        color: #394C52;
+     }
+     .about a:hover
+    {
+        text-decoration: none;
+        color: #845946;
+     }
+#search{
+        margin-top: -8px;
+        margin-left: 585px ;
+        position:relative;
+        border-radius: 5px;
+        
+}
+#submit{
+    border-radius: 10px;
+    background-image: linear-gradient(to left, #405aca,#cdd43c);
+    margin-left: 20px;
+  width: 100px;
+  color: white;
+   
+}
+.pic2{
+    width: 100px;
+    height:100px ;
+    position: relative;
+    margin-top: 110px;
+    border-radius: 15px;
+    margin-left: -10px;
+}
+.pic3{
+    width: 100px;
+    height:100px ;
+    margin-top: 209px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic4{
+    width: 100px;
+    height:100px ;
+    margin-top: 308px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic5{
+    width: 100px;
+    height:100px ;
+    margin-top: 407px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic6{
+    width: 590px;
+    height:100px ;
+    margin-top: 55px;
+    position: absolute;
+    margin-left: 33px;
+}
+.pic7{
+    width: 590px;
+    height:100px ;
+    margin-top: 55px;
+    position: absolute;
+    margin-left: 620px;
+}
+.pic8{
+    width: 100px;
+    height:100px ;
+    position: absolute;
+    margin-top: 112px;
+    border-radius: 15px;
+    margin-left: 1060px;
+}
+.pic9{
+    width: 100px;
+    height:100px ;
+    margin-top: 212px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic10{
+    width: 100px;
+    height:100px ;
+    margin-top: 311px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic11{
+    width: 100px;
+    height:100px ;
+    margin-top: 411px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic12{
+    width: 100px;
+    height:100px ;
+    margin-top: 510px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic13{
+    width: 100px;
+    height:100px ;
+    margin-top: 506px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic14{
+    width: 100px;
+    height:100px ;
+    margin-top: 606px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic15{
+    width: 100px;
+    height:100px ;
+    margin-top: 610px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic16{
+    width: 100px;
+    height:100px ;
+    margin-top: 706px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic17{
+    width: 100px;
+    height:100px ;
+    margin-top: 710px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic18{
+    width: 100px;
+    height:100px ;
+    margin-top: 806px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic19{
+    width: 100px;
+    height:100px ;
+    margin-top: 810px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic20{
+    width: 100px;
+    height:100px ;
+    margin-top: 906px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic21{
+    width: 100px;
+    height:100px ;
+    margin-top: 910px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic22{
+    width: 100px;
+    height:100px ;
+    margin-top: 1006px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic23{
+    width: 100px;
+    height:100px ;
+    margin-top: 1010px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic24{
+    width: 100px;
+    height:100px ;
+    margin-top: 1110px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic25{
+    width: 100px;
+    height:100px ;
+    margin-top: 1106px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic26{
+    width: 100px;
+    height:100px ;
+    margin-top: 1210px;
+    position: absolute;
+    margin-left: 1060px;
+}
+.pic27{
+    width: 100px;
+    height:100px ;
+    margin-top: 1205px;
+    position: absolute;
+    margin-left: -100px;
+}
+.pic28{
+    width: 590px;
+    height:100px ;
+    margin-top: 1264px;
+    position: absolute;
+    margin-left: 33px;
+}
+.pic29{
+    width: 590px;
+    height:100px ;
+    margin-top: 1264px;
+    position: absolute;
+    margin-left: 620px;
+}
+.carre{
+    width: 1050px;
+    height:150px ;
+    background-color:  rgb(214, 232, 238);
+    margin-top:-70px ;
+    margin-left:100px ;
+    box-shadow: 1px 0.3px  7px rgb(90, 90, 236) ;
+transform: scale(1 1);
+border: 1px solid rgb(214, 232, 238) ;
+border-radius: 10px;
+display: block;
+
+}
+.carre:hover{
+transition: 1s ease-in-out;
+background-color: rgb(211, 236, 247);
+display: block;
+}
+.olympien{
+    width: 140px;
+    height:130px ;
+    text-decoration: none;
+    margin-top: 9px;
+    border-radius: 15px;
+    margin-left: 40px;
+    border-radius: 50%;
+
+}
+.mot{
+    margin-top:-120px ;
+    margin-left: 500px;
+    text-decoration: none;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-size:larger ;
+    font-weight: bold;
+    background:linear-gradient(to top, #344ec1,#c6ce20);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: clignoter 1s infinite;
+    border-bottom: ;
+ 
+}
+.mot a{
+    text-decoration: none;
+    border-bottom: none;
+}
+.motd{
+    margin-top:-120px ;
+    margin-left: 460px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-size:larger ;
+    font-weight: bold;
+    background:linear-gradient(to top, #344ec1,#c6ce20);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: clignoter 1s infinite;
+    text-decoration: none;
+}
+@keyframes clignoter{
+    0% {
+      opacity: 1;  
+    }
+    50% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+}
+.mots{
+    margin-top:20px;
+    margin-left: 200px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-size: medium;
+  text-align: justify;
+
+  color: black;
+  
+}
+.mots a{
+    
+  
+  text-decoration: none;
+  color: black;
+  
+}
+.mots a:hover{
+    
+   
+    text-decoration: none;
+    color: black;
+    
+  }
+.carre2{
+    width: 1050px;
+    height:150px ;
+    background-color:  rgb(214, 232, 238);
+    margin-top:40px ;
+    margin-left:-1px ;
+    box-shadow: 1px 0.3px  7px rgb(90, 90, 236) ;
+transform: scale(1 1);
+border: 1px solid rgb(214, 232, 238) ;
+border-radius: 10px;
+}
+.carre2:hover{
+transition: 1s ease-in-out;
+background-color: rgb(211, 236, 247);
+}
+.carre3{
+    width: 1050px;
+    height:150px ;
+    background-color:  rgb(214, 232, 238);
+    margin-top:40px ;
+    margin-left:-1px ;
+    box-shadow: 1px 0.3px  7px rgb(90, 90, 236) ;
+transform: scale(1 1);
+border: 1px solid rgb(214, 232, 238) ;
+border-radius: 10px;
+}
+.carre3:hover{
+transition: 1s ease-in-out;
+background-color: rgb(211, 236, 247);
+}
+.carre4{
+    width: 1050px;
+    height:150px ;
+    background-color:  rgb(214, 232, 238);
+    margin-top:40px ;
+    margin-left:-1px ;
+    box-shadow: 1px 0.3px  7px rgb(90, 90, 236) ;
+transform: scale(1 1);
+border: 1px solid rgb(214, 232, 238) ;
+border-radius: 10px;
+}
+.carre4:hover{
+transition: 1s ease-in-out;
+background-color: rgb(211, 236, 247);
+}
+.carre5{
+    width: 1050px;
+    height:150px ;
+    background-color:  rgb(214, 232, 238);
+    margin-top:40px ;
+    margin-left:-1px ;
+    box-shadow: 1px 0.3px  7px rgb(90, 90, 236) ;
+transform: scale(1 1);
+border: 1px solid rgb(214, 232, 238) ;
+border-radius: 10px;
+}
+.carre5:hover{
+transition: 1s ease-in-out;
+background-color: rgb(211, 236, 247);
+}
+.carre6{
+    width: 1050px;
+    height:150px ;
+    background-color:  rgb(214, 232, 238);
+    margin-top:40px ;
+    margin-left:-1px ;
+    box-shadow: 1px 0.3px  7px rgb(90, 90, 236) ;
+transform: scale(1 1);
+border: 1px solid rgb(214, 232, 238) ;
+border-radius: 10px;
+}
+.carre6:hover{
+transition: 1s ease-in-out;
+background-color: rgb(211, 236, 247);
+}

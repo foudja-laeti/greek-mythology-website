@@ -1,0 +1,214 @@
+body{
+    background-color: rgb(214, 232, 238);
+}
+.pic{
+width: 1055px;
+height:400px ;
+position: relative;
+margin-top: 60px;
+border-radius: 15px;
+margin-left: 100px;
+/*filter: blur(2px);  #394C52 */
+}
+.pan{
+    width:900px ;
+    height:40px ;
+    background-color: rgb(214, 232, 238);
+    margin-top: -450px;
+    margin-left: 275px ;
+    border-radius:10px ;
+    position:relative;
+}
+.acceuil{
+color:#845946;
+margin-top: -30px;
+font-weight: bold;
+margin-left: 350px ;
+position:relative;
+font-size: medium;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+transform: scale(1 1);
+cursor: pointer;
+}
+.acceuil:hover{
+transition: ease-in;
+color: #845946;
+}
+.dieu{
+    color:#394C52;
+    margin-top: -20px;
+    font-weight: bold;
+    margin-left: 460px ;
+    position:relative;
+    font-size: medium;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    transform: scale(1 1);
+    cursor: pointer;
+    text-decoration: none;
+    }
+    .dieu:hover{
+    transition: ease-in;
+     color:#845946;
+    
+    text-decoration: none;
+    }
+    .dieu a{
+        text-decoration: none;
+        color: #394C52;
+    }
+    .dieu a:hover{
+        text-decoration: none;
+        color: #845946;
+    }
+.his{
+        color:#394C52;
+        margin-top: -19px;
+        font-weight: bold;
+        margin-left: 616px ;
+        position:relative;
+        font-size: medium;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        transform: scale(1 1);
+        cursor: pointer;
+        text-decoration: none;
+        }
+    .his:hover{
+        transition: ease-in;
+         color:#394C52;
+        
+        text-decoration: none;
+        }
+    .his a{
+            text-decoration: none;
+            color: #394C52;
+        }
+        .his a:hover{
+            text-decoration: none;
+            color: #845946;
+        }
+.about{
+          color:#394C52;
+            margin-top: -19px;
+            font-weight: bold;
+            margin-left: 752px ;
+            position:relative;
+            font-size: medium;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            transform: scale(1 1);
+            cursor: pointer;
+            text-decoration: none;
+            }
+    .about:hover{
+            transition: ease-in;
+             color:#394C52;
+            
+            text-decoration: none;
+            }
+    .about a
+    {
+        text-decoration: none;
+        color: #394C52;
+     }
+     .about a:hover
+    {
+        text-decoration: none;
+        color: #845946;
+     }
+#search{
+        margin-top: 8px;
+        margin-left: 585px ;
+        position:relative;
+        border-radius: 10px;
+        
+}
+#submit{
+    border-radius: 10px;
+    background-image: linear-gradient(to left, #405aca,#cdd43c);
+    margin-left: 20px;
+  width: 100px;
+  color: white;
+   
+}
+.mot{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: xxX-large;
+    position: relative;
+    margin-top: 20px;
+    margin-left: 200px;
+    color: rgb(239, 234, 234);
+
+}
+.source{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: xx-large;
+    position: relative;
+    margin-top: 70px;
+    margin-left: 490px;
+    color: #394C52;
+}
+.pic1{
+    width: 305px;
+height:200px ;
+position: relative;
+margin-top: 60px;
+border-radius: 15px 15px 0 0;
+margin-left: 100px;
+
+}
+.carre{
+    width:285px ;
+    height:25px ;
+    background-color: #394C52;
+    margin-left: 100px;
+   color: white;
+   padding: 10px;
+
+}
+.pic2{
+    width: 305px;
+height:200px ;
+position: relative;
+margin-top: -30px;
+border-radius: 15px 15px 0 0;
+margin-left: 850px;
+
+}
+.carre1{
+    width:285px ;
+    height:25px ;
+    background-color: #394C52;
+    margin-left: 100px;
+   color: white;
+   padding: 10px;
+margin-top: 1px;
+margin-left: 850px;
+}
+.source2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   
+ 
+    position: relative;
+    margin-top: 20px;
+    margin-left: 140px;
+    color: #394C52;
+}
+.source1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-size: xx-large;
+   font-weight: bold;
+ 
+    position: relative;
+    margin-top: 400px;
+    margin-left: 540px;
+    color: #394C52;
+}
+footer{
+    background-color: #394C52;
+    padding-left: 500px;
+    font-size: large;
+    height: 30px;
+    padding-top: 10px;
+color:white;
+}
